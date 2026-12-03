@@ -587,7 +587,7 @@ public:
 /*0x0570*/ unsigned int             LastSecondaryUseTime;
 /*0x0574*/ bool                     LFG;
 /*0x0575*/ bool                     Linkdead;
-/*0x0578*/ float                    ModelSizeScale;
+/*0x0578*/ float                    GetMeleeRangeVar1;
 /*0x057c*/ bool                     bAnimationOnPop;
 /*0x0580*/ int                      RealEstateItemId;
 /*0x0584*/ bool                     bOfflineMode;
@@ -632,7 +632,7 @@ public:
 /*0x0fc0*/ ActorClient        mActorClient;
 /*0x11d0*/ PlayerAnimationBase* pAnimation;
 /*0x11d8*/ float              MeleeRadius;                        // used by GetMeleeRange
-/*0x11dc*/ float              GetMeleeRangeVar1;
+/*0x11dc*/ uint8_t            Unknown_0x11dc[0x4];
 /*0x11e0*/ unsigned int       CollisionCounter;
 /*0x11e4*/ float              CachedFloorLocationY;
 /*0x11e8*/ float              CachedFloorLocationX;

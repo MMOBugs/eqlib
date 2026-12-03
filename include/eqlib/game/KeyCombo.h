@@ -132,7 +132,7 @@ public:
 /*0x0000*/ KeyCombo     NormalKey[nEQMappableCommands];
 /*0x08a8*/ KeyCombo     AltKey[nEQMappableCommands];
 /*0x1150*/ char         CommandState[nEQMappableCommands];
-/*0x137c*/
+/*0x1374*/
 };
 
 } // namespace eqlib
