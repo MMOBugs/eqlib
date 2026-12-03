@@ -571,7 +571,7 @@ public:
 /*0x058c*/ bool                     Linkdead;
 /*0x058d*/ uint8_t                  Level;
 /*0x058e*/ uint8_t                  CharClass;
-/*0x0590*/ float                    ModelSizeScale;
+/*0x0590*/ float                    GetMeleeRangeVar1;
 /*0x0598*/ int64_t                  HPMax;
 /*0x05a0*/ unsigned int             LoginSerial;
 /*0x05a4*/ char                     LoginRelated[0x20];
@@ -625,7 +625,7 @@ public:
 /*0x0fd0*/ ActorClient        mActorClient;
 /*0x11e0*/ PlayerAnimationBase* pAnimation;
 /*0x11e8*/ float              MeleeRadius;                        // used by GetMeleeRange
-/*0x11ec*/ float              GetMeleeRangeVar1;                  // multiplied with MeleeRadius by get_melee_range
+/*0x11ec*/ int                Unknown0x11ec;
 /*0x11f0*/ unsigned int       CollisionCounter;
 /*0x11f4*/ float              CachedFloorLocationY;
 /*0x11f8*/ float              CachedFloorLocationX;
