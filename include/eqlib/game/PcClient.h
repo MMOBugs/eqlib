@@ -1698,7 +1698,7 @@ public:
 	int GetDeityBitmask() const { return 1 << (GetDeityReal() - 1); }
 };
 
-constexpr size_t PcClient_size = 0x3308; // @sizeof(PcClient) :: 2026-11-24 (live) @ 0x14029C15B
+constexpr size_t PcClient_size = 0x3308; // @sizeof(PcClient) :: 2026-12-03 (live) @ 0x14029C18B
 
 class [[offsetcomments]] PcClient : public PcZoneClient
 {
